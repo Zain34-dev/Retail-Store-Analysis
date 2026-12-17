@@ -1,6 +1,5 @@
 # Retail Sales Data Analysis and Reporting System
 
-Week 01, Task 01 of the System Bytes Data Science Internship.
 
 ## Overview
 This project analyzes retail sales data from the Sample Superstore dataset to answer business questions about revenue, products, regions and seasonal trends. It covers the full workflow: loading, cleaning, analysis, visualization and reporting.
